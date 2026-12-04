@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tell Hutchinson Lighting about your event. Lighting design, laser and lighting rentals, timecode, and VJ services in the San Francisco Bay Area.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308080b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff2e9f'/%3E%3C/svg%3E">
+<title>Contact — Hutchinson Lighting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="dot"></span>HUTCHINSON LIGHTING</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="page-header">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's build the show</h1>
+    <p>Design, rentals, timecode, or a full custom build — tell us about the room and the date.</p>
+  </div>
+</header>
+
+<section class="tight">
+  <div class="wrap grid-2">
+    <form id="contact-form">
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+      </div>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="form-field">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service">
+          <option value="">Choose one</option>
+          <option>Lighting design</option>
+          <option>Rentals</option>
+          <option>Timecode</option>
+          <option>VJ &amp; visuals</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="event-date">Event date (if known)</label>
+        <input type="text" id="event-date" name="event_date" placeholder="e.g. March 14, or flexible">
+      </div>
+      <div class="form-field">
+        <label for="location">City or venue</label>
+        <input type="text" id="location" name="location" autocomplete="off">
+      </div>
+      <div class="form-field">
+        <label for="message">Details</label>
+        <textarea id="message" name="message" rows="6" placeholder="What's the event, roughly how many people, and what are you picturing?" required></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <button type="submit" class="btn btn-primary">Send message</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="spec-list" style="--block-color: var(--laser-cyan); align-self:start;">
+      <div class="spec-row"><span class="k">Email</span><span class="v"><a href="mailto:info@hutchinsonlighting.com" style="color:var(--laser-cyan);">info@hutchinsonlighting.com</a></span></div>
+      <div class="spec-row"><span class="k">Based in</span><span class="v">San Francisco Bay Area</span></div>
+      <div class="spec-row"><span class="k">Working</span><span class="v">Locally and on the road</span></div>
+      <div class="spec-row"><span class="k">Include</span><span class="v">Date, venue or city, rough size, and what you're picturing</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="small-print">© <span id="year"></span> Hutchinson Lighting</span>
+    <div class="foot-links">
+      <a href="mailto:info@hutchinsonlighting.com">info@hutchinsonlighting.com</a>
+     
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

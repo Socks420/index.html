@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Why Hutchinson Lighting exists: 12+ years of lighting and lasers, AVIXA certified, based in the San Francisco Bay Area.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308080b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff2e9f'/%3E%3C/svg%3E">
+<title>About — Hutchinson Lighting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.about-facts{list-style:none;display:flex;flex-wrap:wrap;gap:1.25rem 2rem;margin:1.5rem 0 0;padding:0}
+.about-facts li{min-width:9rem;border-top:2px solid var(--c, var(--laser-magenta, #e91e8c));padding-top:.6rem}
+.about-facts strong{display:block;font-family:var(--font-display);font-weight:400;font-size:1.45rem;line-height:1.1;text-transform:uppercase;letter-spacing:.02em}
+.about-facts span{display:block;margin-top:.2rem;font-size:.85rem;color:var(--ink-dim)}
+.about-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="dot"></span>HUTCHINSON LIGHTING</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="work.html">Work</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="page-header">
+  <div class="wrap about-hero">
+    <div class="about-photo">
+      <img src="images/headshot.jpg" alt="Portrait of the Hutchinson Lighting founder" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
+    </div>
+    <div>
+      <p class="eyebrow">About</p>
+      <h1>Why I do it</h1>
+      <p>I found my path in live events after seeing firsthand what a good one can do for someone's life. I started in some of my favorite venues, then began hosting my own events, and now work with touring artists and larger shows. I treat every event like the most important one, because you never know which moment will stay with someone, or how much of a difference you can make.</p>
+      <ul class="about-facts">
+        <li style="--c: var(--laser-magenta, #e91e8c);"><strong>12+ years</strong><span>Lighting &amp; lasers</span></li>
+        <li style="--c: var(--laser-cyan, #19d3e6);"><strong>AVIXA CTS</strong><span>Certified Technology Specialist</span></li>
+        <li style="--c: var(--laser-green, #3ddc84);"><strong>SF Bay Area</strong><span>Home base</span></li>
+      </ul>
+      <div class="about-actions">
+        <a href="contact.html" class="btn btn-primary">Book a project</a>
+        <a href="work.html" class="btn btn-ghost">See the work</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="small-print">© <span id="year"></span> Hutchinson Lighting</span>
+    <div class="foot-links">
+      <a href="mailto:info@hutchinsonlighting.com">info@hutchinsonlighting.com</a>
+     
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
