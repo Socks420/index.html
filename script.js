@@ -7,7 +7,7 @@ var FORM_ENDPOINT = '';
 
 // Your logo: put the image in the images folder, then set its path here (example: 'images/logo.png').
 // Leave it empty to keep the text name. If the image can't load, the text name comes back automatically.
-var LOGO_URL = '';
+var LOGO_URL = 'hutchinson logo white.png';
 var LOGO_HEIGHT = 36;   // logo height in px on desktop
 
 // ============================================
