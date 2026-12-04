@@ -7,6 +7,5 @@
 - `about.html` — short story, proof points, buttons
 - `contact.html` — contact form + info
 - `styles.css` — all design tokens and styling
-- `script.js` — footer year, mobile menu, contact form, cursor trail
-- `google-apps-script.gs` — the code that receives the contact form (pasted into Google, not uploaded to your site)
+- `script.js` — footer year, mobile menu, contact form
 
