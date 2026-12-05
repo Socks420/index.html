@@ -3,7 +3,7 @@
 // ============================================
 // Paste your Google Apps Script web app URL here (see README, "Contact form").
 // Until it's set, the contact form shows a "not connected yet" message.
-var FORM_ENDPOINT = '';
+var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz7M9_960Xyrx4P3SsaCNMHpNktLY6RP77zANbnB2MLTamC0NstCadGaAWjYHU_g-76oQ/exec';
 
 
 // ============================================
